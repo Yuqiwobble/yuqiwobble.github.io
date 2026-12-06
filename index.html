@@ -1,78 +1,58 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="好玩主义的个人主页，收录 1 月 17 日、3 月 14 日和 4 月 20 日的钢琴演奏。">
-  <meta name="theme-color" content="#f8f7f2">
-  <title>好玩主义 · 钢琴随记</title>
+  <meta name="description" content="Yuqi’s personal site and collections of piano performances, BJD photography, and photos of two Devon Rex cats.">
+  <meta name="theme-color" content="#f8f4ee">
+  <title>Yuqi</title>
   <link rel="stylesheet" href="style.css">
-  <script src="player.js" defer></script>
 </head>
 <body id="top">
-  <header class="bar shell">
-    <a class="brand" href="#top"><span class="mark" aria-hidden="true">✳</span> 好玩主义</a>
-    <nav aria-label="主导航"><a href="#archive">往期影像</a></nav>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead wrap">
+    <a class="wordmark" href="./">Yuqi<span>.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="./" aria-current="page">About</a>
+      <a href="piano.html">Piano</a>
+      <a href="bjd.html">BJD Photography</a>
+      <a href="cats.html">Two Cats</a>
+    </nav>
   </header>
-
-  <main class="shell">
-    <section aria-labelledby="title">
-      <div class="intro">
-        <h1 id="title">钢琴随记<span aria-hidden="true">.</span></h1>
-        <p>把弹琴的日子，留在这里。</p>
-      </div>
-
-      <article class="feature">
-        <a class="preview" href="media/04-20.mp4" data-video data-title="4 月 20 日">
-          <img src="media/04-20.jpg" alt="" width="1280" height="720" fetchpriority="high">
-          <span class="play" aria-label="播放 4 月 20 日"></span>
-        </a>
-        <div class="feature-caption">
-          <div><p class="label">钢琴演奏 · 4:29</p><h2>4 月 20 日</h2></div>
-          <a class="watch" href="media/04-20.mp4" data-video data-title="4 月 20 日">播放视频<span class="sr-only">，4 月 20 日</span></a>
+  <main id="main" class="wrap">
+    <section class="about" aria-labelledby="intro-title">
+      <div class="about-copy">
+        <h1 id="intro-title">Hi, I'm Yuqi <span class="intro">— someone who seeks to understand markets through quantitative analysis and the world through art.</span></h1>
+        <div class="bio">
+          <p>FinTech student at Fudan University and former exchange student at UChicago.</p>
+          <p>Financial markets by day, piano and ball-jointed dolls (BJDs) by night.</p>
+          <p>Proud mom of two Devon Rex cats.</p>
         </div>
-      </article>
+        <p class="motto"><strong>Stay curious about the world, stay in love with life.</strong></p>
+      </div>
+      <img class="portrait" src="media/cats/yuqi-gollum-and-monica.webp" alt="Yuqi with her two Devon Rex cats, Gollum and Monica" fetchpriority="high">
     </section>
-
-    <section class="archive" id="archive" aria-labelledby="archive-title">
-      <h2 id="archive-title">往期影像</h2>
-      <div class="archive-grid">
-        <article>
-          <a class="archive-link" href="media/03-14.mp4" data-video data-title="3 月 14 日">
-            <span class="preview">
-              <img src="media/03-14.jpg" alt="" width="1280" height="720" loading="lazy">
-              <span class="play" aria-hidden="true"></span>
-            </span>
-            <h3><span class="sr-only">播放 </span>3 月 14 日</h3>
-            <p class="label">合奏 · 4:39</p>
-          </a>
-        </article>
-        <article>
-          <a class="archive-link" href="media/01-17.mp4" data-video data-title="1 月 17 日">
-            <span class="preview">
-              <img src="media/01-17.jpg" alt="" width="1280" height="720" loading="lazy">
-              <span class="play" aria-hidden="true"></span>
-            </span>
-            <h3><span class="sr-only">播放 </span>1 月 17 日</h3>
-            <p class="label">钢琴演奏 · 2:39</p>
-          </a>
-        </article>
+    <section class="collections" aria-labelledby="collections-title">
+      <h2 id="collections-title">Collections</h2>
+      <div class="collection-grid">
+        <a class="collection" href="piano.html">
+          <img src="media/piano/the-lark-concert.webp" alt="" loading="lazy">
+          <h3>Piano</h3>
+        </a>
+        <a class="collection" href="bjd.html">
+          <img src="media/bjd/4-1-thumb.webp" width="700" height="467" alt="" loading="lazy">
+          <h3>BJD Photography</h3>
+        </a>
+        <a class="collection" href="cats.html">
+          <img src="media/cats/yuqi-and-monica-thumb.webp" width="700" height="467" alt="" loading="lazy">
+          <h3>Two Cats</h3>
+        </a>
       </div>
     </section>
   </main>
-
-  <footer class="shell footer">
-    <a class="brand" href="#top"><span class="mark" aria-hidden="true">✳</span> 好玩主义</a>
-    <a href="#top">回到顶部</a>
+  <footer class="footer wrap">
+    <a class="wordmark" href="./">Yuqi<span>.</span></a>
+    <a href="#top">Back to top</a>
   </footer>
-
-  <dialog class="player" aria-labelledby="player-title">
-    <div class="player-header">
-      <h2 id="player-title"></h2>
-      <form method="dialog"><button type="submit" autofocus>关闭</button></form>
-    </div>
-    <video controls playsinline preload="metadata"></video>
-    <p class="player-error" role="status" hidden>视频加载失败。<a download>下载视频</a></p>
-  </dialog>
 </body>
 </html>
