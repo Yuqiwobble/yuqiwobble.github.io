@@ -37,9 +37,11 @@ h1, h2, h3 { font-weight: 500; line-height: 1.02; }
 .wrap { width: min(1180px, 100% - clamp(36px, 10vw, 120px)); margin-inline: auto; }
 .masthead, .footer { display: flex; justify-content: space-between; align-items: center; gap: 14px 32px; padding-block: 17px; }
 .masthead { border-bottom: 1px solid var(--line); }
+.masthead-identity { display: flex; flex-direction: column; gap: 5px; }
+.contact { color: var(--muted); font-size: .95rem; }
 .masthead nav { display: flex; flex-wrap: wrap; align-items: center; gap: 8px clamp(16px, 3vw, 38px); }
 .masthead a, .footer a { text-decoration: none; }
-.masthead nav a:hover, .masthead nav a[aria-current], .footer > a:last-child:hover { color: var(--accent); text-decoration: underline; text-underline-offset: .28em; }
+.masthead nav a:hover, .masthead nav a[aria-current], .masthead .contact:hover, .footer > a:last-child:hover { color: var(--accent); text-decoration: underline; text-underline-offset: .28em; }
 .wordmark { font-weight: 600; font-size: 1.65rem; line-height: 1; letter-spacing: -.045em; }
 .wordmark span { color: var(--accent); }
 
