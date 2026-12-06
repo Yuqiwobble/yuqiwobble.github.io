@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="好玩主义的个人主页，收录 1 月 17 日、3 月 14 日和 4 月 20 日的钢琴演奏。">
+  <meta name="theme-color" content="#f8f7f2">
+  <title>好玩主义 · 钢琴随记</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="player.js" defer></script>
+</head>
+<body id="top">
+  <header class="bar shell">
+    <a class="brand" href="#top"><span class="mark" aria-hidden="true">✳</span> 好玩主义</a>
+    <nav aria-label="主导航"><a href="#archive">往期影像</a></nav>
+  </header>
+
+  <main class="shell">
+    <section aria-labelledby="title">
+      <div class="intro">
+        <h1 id="title">钢琴随记<span aria-hidden="true">.</span></h1>
+        <p>把弹琴的日子，留在这里。</p>
+      </div>
+
+      <article class="feature">
+        <a class="preview" href="media/04-20.mp4" data-video data-title="4 月 20 日">
+          <img src="media/04-20.jpg" alt="" width="1280" height="720" fetchpriority="high">
+          <span class="play" aria-label="播放 4 月 20 日"></span>
+        </a>
+        <div class="feature-caption">
+          <div><p class="label">钢琴演奏 · 4:29</p><h2>4 月 20 日</h2></div>
+          <a class="watch" href="media/04-20.mp4" data-video data-title="4 月 20 日">播放视频<span class="sr-only">，4 月 20 日</span></a>
+        </div>
+      </article>
+    </section>
+
+    <section class="archive" id="archive" aria-labelledby="archive-title">
+      <h2 id="archive-title">往期影像</h2>
+      <div class="archive-grid">
+        <article>
+          <a class="archive-link" href="media/03-14.mp4" data-video data-title="3 月 14 日">
+            <span class="preview">
+              <img src="media/03-14.jpg" alt="" width="1280" height="720" loading="lazy">
+              <span class="play" aria-hidden="true"></span>
+            </span>
+            <h3><span class="sr-only">播放 </span>3 月 14 日</h3>
+            <p class="label">合奏 · 4:39</p>
+          </a>
+        </article>
+        <article>
+          <a class="archive-link" href="media/01-17.mp4" data-video data-title="1 月 17 日">
+            <span class="preview">
+              <img src="media/01-17.jpg" alt="" width="1280" height="720" loading="lazy">
+              <span class="play" aria-hidden="true"></span>
+            </span>
+            <h3><span class="sr-only">播放 </span>1 月 17 日</h3>
+            <p class="label">钢琴演奏 · 2:39</p>
+          </a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="shell footer">
+    <a class="brand" href="#top"><span class="mark" aria-hidden="true">✳</span> 好玩主义</a>
+    <a href="#top">回到顶部</a>
+  </footer>
+
+  <dialog class="player" aria-labelledby="player-title">
+    <div class="player-header">
+      <h2 id="player-title"></h2>
+      <form method="dialog"><button type="submit" autofocus>关闭</button></form>
+    </div>
+    <video controls playsinline preload="metadata"></video>
+    <p class="player-error" role="status" hidden>视频加载失败。<a download>下载视频</a></p>
+  </dialog>
+</body>
+</html>
